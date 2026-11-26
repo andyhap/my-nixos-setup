@@ -162,9 +162,8 @@
       edit-flake = "sudo nano ~/nixos-config/flake.nix";
 
       # --- Hyprland ---
-      edit-hypr = "nano ~/nixos-config/config/hypr/hyprland.conf";
+      edit-hypr = "nano ~/nixos-config/config/hypr/hyprland.lua";
       edit-kitty-wrapper = "nano ~/nixos-config/config/hypr/scripts/kitty-wrapper.sh";
-      edit-thunar = "nano ~/nixos-config/config/thunar/gtk.css";
 
       # --- Repo ---
       croot = "cd ~/nixos-config";
@@ -192,13 +191,13 @@
       ./config/hypr/modules;
 
     "hypr/hyprland.conf".source =
-      ./config/hypr/hyprland.conf;   
+      ./config/hypr/hyprland.conf;
 
-     "hypr/scripts/kitty-wrapper.sh".source =
+    "hypr/scripts/kitty-wrapper.sh".source =
       ./config/hypr/scripts/kitty-wrapper.sh;
-   };
+  };
 
-  # Hyperland dynamic border
+  # Hyprland dynamic border
   home.file.".local/bin/update-hypr-colors.sh" = {
     source = ./config/hypr/scripts/update-hypr-colors.sh;
     executable = true;

@@ -48,7 +48,7 @@ in
     "nvidia_drm"
   ];
 
- boot.kernelParams = [
+  boot.kernelParams = [
     "quiet"
     "splash"
     "loglevel=3"
@@ -242,7 +242,7 @@ in
   programs.nix-ld.enable = true;
 
   xdg.portal = {
-  enable = true;
+    enable = true;
 
     extraPortals = [
       pkgs.xdg-desktop-portal-hyprland
@@ -269,11 +269,11 @@ in
 
   users.groups.ubridge = {};
 
-   security.wrappers.gpu-screen-recorder = {
-     owner = "root";
-     group = "root";
-     capabilities = "cap_sys_admin+ep";
-     source = "${pkgs.gpu-screen-recorder}/bin/gpu-screen-recorder";
+  security.wrappers.gpu-screen-recorder = {
+    owner = "root";
+    group = "root";
+    capabilities = "cap_sys_admin+ep";
+    source = "${pkgs.gpu-screen-recorder}/bin/gpu-screen-recorder";
   };
 
   security.wrappers.gsr-kms-server = {
@@ -329,7 +329,7 @@ in
     });
   '';
 
-  # NVDIA Driver
+  # NVIDIA Driver
   services.xserver.videoDrivers = [
     "modesetting"
     "nvidia"

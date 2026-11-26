@@ -54,7 +54,7 @@
           home-manager.useGlobalPkgs = true;
           home-manager.useUserPackages = true;
           home-manager.extraSpecialArgs = { inherit inputs; };
-	  home-manager.users.andyh = import ./home.nix;
+          home-manager.users.andyh = import ./home.nix;
           home-manager.backupFileExtension = "backup";
         }
       ];
